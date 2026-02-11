@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ShopFloor } from './pages/ShopFloor';
 import { Checkout } from './pages/Checkout';
-import { ShoppingBag, Search, Menu, X } from 'lucide-react';
+import { ShoppingBag, Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const App: React.FC = () => {
